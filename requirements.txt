@@ -10,3 +10,5 @@ scipy
 python-dotenv
 razorpay
 gunicorn
+pywebview
+pyinstaller
